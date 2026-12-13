@@ -39,7 +39,9 @@ export interface IPaginationOptions<CustomMetaType = IPaginationMeta> {
 
   /**
    * @default true
-   * Turn off pagination count total queries. itemCount, totalItems, itemsPerPage and totalPages will be undefined
+   * Set to false to skip the total count query. In the default metadata,
+   * totalItems and totalPages are then undefined. itemCount still reports
+   * the number of returned items and itemsPerPage is the requested limit.
    */
   countQueries?: boolean;
 
